@@ -2,6 +2,8 @@ import 'dart:async';
 
 import 'package:dio/dio.dart';
 import 'package:dio_debug_logger/dio_debug_logger.dart';
+// material_ui needs Flutter 3.47+; the example still runs on older Flutter.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 import 'mock_api.dart';

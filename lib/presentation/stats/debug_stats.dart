@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../../utils/material.dart';
 
 import '../../storage/debug_model.dart';
 import '../../storage/debug_storage.dart';

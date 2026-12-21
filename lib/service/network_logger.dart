@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import '../utils/material.dart';
 
 import '../environment/debug_environment.dart';
 import '../presentation/overlay/debug_overlay.dart';

@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import '../../utils/material.dart';
 
 import '../../storage/debug_model.dart';
 import '../../utils/log_formatter.dart';

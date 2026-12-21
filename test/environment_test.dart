@@ -2,7 +2,7 @@ import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 import 'package:dio_debug_logger/dio_debug_logger.dart';
-import 'package:flutter/material.dart';
+import 'package:dio_debug_logger/utils/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

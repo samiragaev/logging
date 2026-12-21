@@ -1,3 +1,12 @@
+## 0.4.3
+
+- Tested with Flutter 3.50 and 3.44; no analyzer warnings on the latest Flutter.
+- Material widgets are imported through one internal file, so the
+  `package:flutter/material.dart` deprecation (Flutter 3.47+) is handled in
+  one place. The package still supports Flutter 3.32+.
+- The example app builds with Android Gradle Plugin 9.3.1 and Gradle 9.5.0,
+  the minimum versions Flutter 3.50 accepts.
+
 ## 0.4.2
 
 - Homepage now points to https://samiragaev.com.
